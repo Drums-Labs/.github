@@ -28,6 +28,7 @@ haven't measured yet, is on [bench.drums.run](https://bench.drums.run).
 | [drums-python-sdk](https://github.com/Drums-Labs/drums-python-sdk) | `pip install drums-sdk`: the Python client, the `drums` CLI and an MCP server |
 | [drumsd](https://github.com/Drums-Labs/drumsd) | The host daemon, if you want to run desktops on your own server |
 | [drums-verifiers](https://github.com/Drums-Labs/drums-verifiers) | Environments for [verifiers](https://github.com/PrimeIntellect-ai/verifiers) and prime-rl, plus a seeded task generator |
+| [drums-agentenv](https://github.com/Drums-Labs/drums-agentenv) | `pip install drums-agentenv`: Drums desktops as an AgentEnv sandbox provider |
 | [drums-cookbook](https://github.com/Drums-Labs/drums-cookbook) | Scripts that load tasks into a Drums project |
 | [drums-criu](https://github.com/Drums-Labs/drums-criu) | Our fork of [CRIU](https://criu.org), which drumsd uses to restore and fork desktops |
 
