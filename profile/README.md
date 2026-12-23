@@ -27,8 +27,8 @@ Drums Cloud is open to invited teams ([request access](https://console.drums.run
 
 - write tasks with automatic checks, and [measure a model](https://docs.drums.run/guides/run-an-evaluation) on them on
   real Linux desktops
-- train an open model on those tasks, [on our GPUs](https://docs.drums.run/guides/train-on-drums-gpus) or
-  [on yours](https://docs.drums.run/guides/train-on-your-compute)
+- train an open model on those tasks, [on our GPUs](https://docs.drums.run/guides/train-on-drums-gpus) (switched
+  on per workspace) or [on yours](https://docs.drums.run/guides/train-on-your-compute)
 - [call the trained model](https://docs.drums.run/guides/deploy-and-call) with an API key
 - [download its weights](https://docs.drums.run/guides/download-weights) and run them on your own hardware
 
