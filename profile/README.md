@@ -16,10 +16,29 @@
   <a href="https://console.drums.run">Console</a>
 </p>
 
-Drums is infrastructure for training and evaluating computer-use agents. One Linux server runs hundreds of isolated
-desktops that share a single running OS, so a desktop can be forked into copies, reset to a clean start in about half
-a second, and scored by the task's own checker with a validity verdict attached. How we measured that, and what we
-haven't measured yet, is on [bench.drums.run](https://bench.drums.run).
+Post-training infrastructure for companies that want to own their models, starting with computer-use.
+
+You get a model trained on your own tasks. It looks at a screen, clicks and types. You call it from your code, and you
+can download it and run it on hardware you own.
+
+## What works today
+
+Drums Cloud is open to invited teams ([request access](https://console.drums.run/request-access)). There you can:
+
+- write tasks with automatic checks, and [measure a model](https://docs.drums.run/guides/run-an-evaluation) on them on
+  real Linux desktops
+- train an open model on those tasks, [on our GPUs](https://docs.drums.run/guides/train-on-drums-gpus) (switched
+  on per workspace) or [on yours](https://docs.drums.run/guides/train-on-your-compute)
+- [call the trained model](https://docs.drums.run/guides/deploy-and-call) with an API key
+- [download its weights](https://docs.drums.run/guides/download-weights) and run them on your own hardware
+
+Planned: adding your own app to the desktop yourself. Today, tasks run on our standard Linux desktop.
+
+You can also run the desktops on your own server. One server runs many isolated Linux desktops. Each can be copied
+mid-task, reset to a clean start, and scored by the task's own check. With 32 desktops running, a reset took a median
+of 0.54 s ([how we measured it](https://github.com/Drums-Labs/drums-criu/blob/drums-main/Documentation/under-the-hood/drums-fork.md#base-and-measurements)).
+It takes longer when more are running. More results, including the ones we lost, are on
+[bench.drums.run](https://bench.drums.run).
 
 ## Repositories
 
@@ -34,8 +53,7 @@ haven't measured yet, is on [bench.drums.run](https://bench.drums.run).
 
 ## Try it
 
-Drums Cloud is open to invited teams until January 2027 ([request access](https://console.drums.run/request-access)).
-With an invite, create an API key in the console, then:
+With an invite, create an API key in the [console](https://console.drums.run), then:
 
 ```bash
 pip install drums-sdk
@@ -56,6 +74,10 @@ with drums.connect() as client:
 
 To run desktops on your own Ubuntu 24.04 server instead, follow the
 [drumsd install guide](https://github.com/Drums-Labs/drumsd/blob/main/docs/install.md).
+
+## About
+
+Founders: Harun Khan (CEO) and Sahil Jagtap (CTO). The company is Drums Labs, Inc.
 
 Drums code is Apache-2.0; drums-criu is GPL-2.0, like upstream CRIU. Report security issues privately, as described
 in each repository's SECURITY.md.
