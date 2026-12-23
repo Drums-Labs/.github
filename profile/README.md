@@ -36,9 +36,9 @@ Planned: adding your own app to the desktop yourself. Today, tasks run on our st
 
 You can also run the desktops on your own server. One server runs many isolated Linux desktops. Each can be copied
 mid-task, reset to a clean start, and scored by the task's own check. With 32 desktops running, a reset took a median
-of 0.54 s ([how we measured it](https://github.com/Drums-Labs/drums-criu/blob/drums-main/Documentation/under-the-hood/drums-fork.md#base-and-measurements)).
-It takes longer when more are running. More results, including the ones we lost, are on
-[bench.drums.run](https://bench.drums.run).
+of 0.54 s ([how we measured it](https://bench.drums.run/benchmarks#how-long-a-reset-takes)). The program that drove
+that test ran on the same server, and resets take longer when more desktops are running. The
+[main results](https://bench.drums.run/results) are on bench.drums.run, with the comparisons we lost.
 
 ## Repositories
 
